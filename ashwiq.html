@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ashvik Ahamed - Portfolio</title>
+  <style>
+    /* -------- Global Styles -------- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: #f4f6f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    h1, h2, h3 {
+      margin-bottom: 10px;
+    }
+
+    /* -------- Header -------- */
+    header {
+      background: linear-gradient(135deg, #0077b6, #00b4d8);
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+      border-bottom-left-radius: 50px;
+      border-bottom-right-radius: 50px;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      opacity: 0.9;
+    }
+
+    /* -------- Container -------- */
+    .container {
+      width: 90%;
+      max-width: 1000px;
+      margin: 30px auto;
+    }
+
+    /* -------- Card Layout -------- */
+    .card {
+      background: white;
+      padding: 25px;
+      margin: 20px 0;
+      border-radius: 20px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease-in-out;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    /* -------- Skills -------- */
+    .skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .skill {
+      background: #00b4d8;
+      color: white;
+      padding: 8px 15px;
+      border-radius: 25px;
+      font-size: 0.9rem;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .skill:hover {
+      background: #0077b6;
+    }
+
+    /* -------- Contact -------- */
+    .contact {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .contact a {
+      color: #0077b6;
+      font-weight: bold;
+    }
+
+    /* -------- Footer -------- */
+    footer {
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+      background: #0077b6;
+      color: white;
+      border-top-left-radius: 20px;
+      border-top-right-radius: 20px;
+    }
+
+    /* -------- Responsive -------- */
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.8rem;
+      }
+      .skills-list {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>ASHVIK AHAMED. A</h1>
+    <p>Information Technology | Register No: 24BIT224</p>
+  </header>
+
+  <!-- About Section -->
+  <div class="container">
+    <div class="card">
+      <h2>About Me</h2>
+      <p>Hello! I’m Ashvik Ahamed, an aspiring IT professional passionate about programming, design, and creating modern digital experiences. I enjoy coding, building projects, and designing layouts with creative tools.</p>
+    </div>
+
+    <!-- Skills Section -->
+    <div class="card">
+      <h2>Skills</h2>
+      <div class="skills-list">
+        <span class="skill">C Programming</span>
+        <span class="skill">C++ Programming</span>
+        <span class="skill">Python</span>
+        <span class="skill">HTML</span>
+        <span class="skill">CSS</span>
+        <span class="skill">JavaScript</span>
+        <span class="skill">GitHub</span>
+        <span class="skill">Canva</span>
+      </div>
+    </div>
+
+    <!-- Projects Section -->
+    <div class="card">
+      <h2>Projects</h2>
+      <ul>
+        <li>Created a digital portfolio using HTML, CSS, and JavaScript</li>
+        <li>Designed layouts using Canva</li>
+        <li>Version control projects with GitHub</li>
+      </ul>
+    </div>
+
+    <!-- Contact Section -->
+    <div class="card">
+      <h2>Contact</h2>
+      <div class="contact">
+        <p>📞 Phone: <a href="tel:9994372691">9994372691</a></p>
+        <p>📧 Email: <a href="mailto:ashvikahamed16@gmail.com">ashvikahamed16@gmail.com</a></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Ashvik Ahamed | Portfolio</p>
+  </footer>
+
+  <!-- JavaScript for Animation -->
+  <script>
+    // Small fade-in animation for cards
+    document.addEventListener("DOMContentLoaded", () => {
+      const cards = document.querySelectorAll(".card");
+      cards.forEach((card, index) => {
+        card.style.opacity = "0";
+        card.style.transform = "translateY(30px)";
+        setTimeout(() => {
+          card.style.transition = "0.6s ease";
+          card.style.opacity = "1";
+          card.style.transform = "translateY(0)";
+        }, 200 * index);
+      });
+    });
+  </script>
+
+</body>
+</html>
+<!-- Contact Section -->
+<div class="card">
+  <h2>Contact Me</h2>
+  <form action="https://formspree.io/f/mqakvdva" method="POST" class="contact-form">
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="_replyto" required>
+
+    <label for="message">Message:</label>
+    <textarea id="message" name="message" rows="5" required></textarea>
+
+    <button type="submit">Send Message</button>
+  </form>
+</div>
